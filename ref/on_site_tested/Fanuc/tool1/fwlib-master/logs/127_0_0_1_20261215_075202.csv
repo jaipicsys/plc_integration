@@ -1,0 +1,8 @@
+time,machine,online,state,Machine state,Mode,Alarm,Emergency stop,Parts count (6711),Parts total (6712),Parts required (6713),Program number,Feed rate,Run time total,alarms,operating_s,idle_s,no_data_s
+2026-12-15 07:52:02.179,127.0.0.1,1,running,running,MEMORY,no,no,6,1006,500,O1234,250,0 h 00 min 46 s,,0.0,0.0,0.0
+2026-12-15 07:52:03.129,127.0.0.1,1,running,running,MEMORY,no,no,6,1006,500,O1234,250,0 h 00 min 46 s,,0.95,0.0,0.0
+2026-12-15 07:52:04.129,127.0.0.1,1,idle,idle,MEMORY,no,no,7,1007,500,O1234,0,0 h 00 min 47 s,,1.95,0.0,0.0
+2026-12-15 07:52:05.129,127.0.0.1,1,idle,idle,MEMORY,no,no,7,1007,500,O1234,0,0 h 00 min 47 s,,1.95,1.0,0.0
+2026-12-15 07:52:06.129,127.0.0.1,1,idle,idle,MEMORY,no,no,7,1007,500,O1234,0,0 h 00 min 47 s,,1.95,2.0,0.0
+2026-12-15 07:52:07.129,127.0.0.1,1,running,running,MEMORY,no,no,7,1007,500,O1234,250,0 h 00 min 47 s,,1.95,3.0,0.0
+2026-12-15 07:52:08.128,127.0.0.1,1,running,running,MEMORY,no,no,7,1007,500,O1234,250,0 h 00 min 48 s,,2.949,3.0,0.0

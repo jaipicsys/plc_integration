@@ -1,0 +1,4 @@
+time,machine,online,state,Machine state,Mode,Alarm,Emergency stop,Parts count (6711),Parts total (6712),Parts required (6713),Program number,Feed rate,Spindle speed,Run time total,Cutting time total,alarms,operating_s,idle_s,no_data_s
+2026-12-12 16:20:53.122,192.168.100.40,1,idle,idle,MEMORY,no,no,40,not available (262144),0,O555,0,0,11 h 44 min 35 s,not available (720896),,0.0,0.0,0.0
+2026-12-12 16:20:53.927,192.168.100.40,1,idle,idle,MEMORY,no,no,40,not available (262144),0,O555,0,0,11 h 44 min 35 s,not available (720896),,0.0,0.805,0.0
+2026-12-12 16:20:54.946,192.168.100.40,1,idle,idle,MEMORY,no,no,40,not available (262144),0,O555,0,0,11 h 44 min 35 s,not available (720896),,0.0,1.824,0.0

@@ -1,0 +1,15 @@
+time,machine,online,state,Machine state,Parts count (6711),Parts total (6712),operating_s,idle_s,no_data_s
+38:30.1,192.168.1.1,1,emergency stop,emergency stop,74,0,0,0,0
+38:30.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,0.825,0
+38:31.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,1.824,0
+38:32.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,2.828,0
+38:33.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,3.824,0
+38:34.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,4.825,0
+38:35.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,5.836,0
+38:36.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,6.832,0
+38:37.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,7.833,0
+38:38.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,8.832,0
+38:39.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,9.836,0
+38:40.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,10.828,0
+38:41.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,11.833,0
+38:42.9,192.168.1.1,1,emergency stop,emergency stop,74,0,0,12.836,0
