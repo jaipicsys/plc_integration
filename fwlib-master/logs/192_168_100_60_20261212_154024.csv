@@ -1,0 +1,15 @@
+time,machine,online,state,Machine state,Mode,Alarm,Emergency stop,Parts count (6711),Parts total (6712),Parts required (6713),Program number,Feed rate,Spindle speed,Run time total,Cutting time total,alarms,operating_s,idle_s,no_data_s
+2026-12-12 15:40:25.191,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,0.0,0.0
+2026-12-12 15:40:26.023,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,0.832,0.0
+2026-12-12 15:40:26.991,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,1.8,0.0
+2026-12-12 15:40:28.007,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,2.816,0.0
+2026-12-12 15:40:28.999,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,3.808,0.0
+2026-12-12 15:40:29.999,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,4.808,0.0
+2026-12-12 15:40:31.004,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,5.813,0.0
+2026-12-12 15:40:31.979,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,6.788,0.0
+2026-12-12 15:40:33.020,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,7.829,0.0
+2026-12-12 15:40:34.012,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,8.821,0.0
+2026-12-12 15:40:35.004,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,9.813,0.0
+2026-12-12 15:40:36.015,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,10.824,0.0
+2026-12-12 15:40:37.003,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,11.812,0.0
+2026-12-12 15:40:37.995,192.168.100.60,1,feed hold,feed hold,MEMORY,no,no,7,not available (196608),0,O554,0,0,412 h 10 min 32 s,not available (917504),,0.0,12.804,0.0

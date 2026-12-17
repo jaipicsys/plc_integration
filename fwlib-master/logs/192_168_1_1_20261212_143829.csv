@@ -1,0 +1,15 @@
+time,machine,online,state,Machine state,Parts count (6711),Parts total (6712),operating_s,idle_s,no_data_s
+2026-12-12 14:38:30.089,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,0.0,0.0
+2026-12-12 14:38:30.915,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,0.825,0.0
+2026-12-12 14:38:31.913,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,1.824,0.0
+2026-12-12 14:38:32.917,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,2.828,0.0
+2026-12-12 14:38:33.913,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,3.824,0.0
+2026-12-12 14:38:34.914,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,4.825,0.0
+2026-12-12 14:38:35.925,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,5.836,0.0
+2026-12-12 14:38:36.921,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,6.832,0.0
+2026-12-12 14:38:37.923,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,7.833,0.0
+2026-12-12 14:38:38.921,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,8.832,0.0
+2026-12-12 14:38:39.925,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,9.836,0.0
+2026-12-12 14:38:40.917,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,10.828,0.0
+2026-12-12 14:38:41.922,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,11.833,0.0
+2026-12-12 14:38:42.925,192.168.1.1,1,emergency stop,emergency stop,74,0,0.0,12.836,0.0

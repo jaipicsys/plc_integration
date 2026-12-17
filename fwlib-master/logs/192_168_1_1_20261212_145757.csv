@@ -1,0 +1,6 @@
+time,machine,online,state,Machine state,Mode,Alarm,Emergency stop,Parts count (6711),Parts total (6712),Parts required (6713),Program number,Feed rate,Spindle speed,Run time total,Cutting time total,alarms,operating_s,idle_s,no_data_s
+2026-12-12 14:57:58.398,192.168.1.1,1,emergency stop,emergency stop,JOG,YES,YES,74,0,0,1,0,0,158 h 45 min 03 s,not available (262144),EX1225: EMERGENCY PUSH BUTTON PRESSED,0.0,6.699,0.0
+2026-12-12 14:57:59.211,192.168.1.1,1,emergency stop,emergency stop,JOG,YES,YES,74,0,0,1,0,0,158 h 45 min 03 s,not available (262144),EX1225: EMERGENCY PUSH BUTTON PRESSED,0.0,7.512,0.0
+2026-12-12 14:58:00.194,192.168.1.1,1,emergency stop,emergency stop,JOG,YES,YES,74,0,0,1,0,0,158 h 45 min 03 s,not available (262144),EX1225: EMERGENCY PUSH BUTTON PRESSED,0.0,8.495,0.0
+2026-12-12 14:58:01.202,192.168.1.1,1,emergency stop,emergency stop,JOG,YES,YES,74,0,0,1,0,0,158 h 45 min 03 s,not available (262144),EX1225: EMERGENCY PUSH BUTTON PRESSED,0.0,9.502,0.0
+2026-12-12 14:58:02.209,192.168.1.1,1,emergency stop,emergency stop,JOG,YES,YES,74,0,0,1,0,0,158 h 45 min 03 s,not available (262144),EX1225: EMERGENCY PUSH BUTTON PRESSED,0.0,10.51,0.0
